@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Nayra Tasbiha Ihyak — 28 Desember 2026. Sebuah anugerah, awal dari kisah yang indah.">
+  <title>Nayra Tasbiha Ihyak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Manrope:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f6f0;
+      --ink: #554d43;
+      --muted: #948777;
+      --line: #c9bba4;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Manrope", sans-serif;
+      text-align: center;
+    }
+    main {
+      width: min(100%, 900px);
+      padding: 48px 20px;
+      animation: appear 1.5s ease both;
+    }
+    .eyebrow {
+      margin: 0 0 34px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2.5rem, 7vw, 5.2rem);
+      line-height: 1.05;
+      font-weight: 400;
+      letter-spacing: -.035em;
+      white-space: nowrap;
+    }
+    .ornament {
+      width: 48px;
+      height: 1px;
+      margin: 34px auto 22px;
+      background: var(--line);
+    }
+    .date {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: .12em;
+    }
+    .prayer {
+      max-width: 660px;
+      margin: 64px auto 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      line-height: 1.55;
+      font-weight: 400;
+    }
+    .amen {
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 520px) {
+      body { padding: 18px; }
+      main { padding: 34px 4px; }
+      h1 { white-space: normal; }
+      .eyebrow { margin-bottom: 28px; letter-spacing: .2em; }
+      .prayer { margin-top: 48px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      main { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Selamat datang, buah hati kami</p>
+    <h1>Nayra Tasbiha Ihyak</h1>
+    <div class="ornament" aria-hidden="true"></div>
+    <p class="date">28 Desember 2026</p>
+    <p class="prayer">
+      Semoga hidupmu menjadi tasbih yang tak pernah putus menyebut nama-Nya,
+      dan jiwamu senantiasa bercahaya dalam limpahan kasih dan rahmat-Nya.
+    </p>
+    <p class="amen">Amin ya Rabbal 'alamin.</p>
+  </main>
+</body>
+</html>
