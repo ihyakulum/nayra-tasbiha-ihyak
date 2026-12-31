@@ -1,111 +1,50 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6f0">
-  <meta name="description" content="Nayra Tasbiha Ihyak — 28 Desember 2026. Sebuah anugerah, awal dari kisah yang indah.">
-  <title>Nayra Tasbiha Ihyak</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Manrope:wght@300;400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f8f6f0;
-      --ink: #554d43;
-      --muted: #948777;
-      --line: #c9bba4;
-    }
-    * { box-sizing: border-box; }
-    html, body { min-height: 100%; }
-    body {
-      margin: 0;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      padding: 28px;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Manrope", sans-serif;
-      text-align: center;
-    }
-    main {
-      width: min(100%, 900px);
-      padding: 48px 20px;
-      animation: appear 1.5s ease both;
-    }
-    .eyebrow {
-      margin: 0 0 34px;
-      color: var(--muted);
-      font-size: 10px;
-      font-weight: 400;
-      letter-spacing: .28em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(2.5rem, 7vw, 5.2rem);
-      line-height: 1.05;
-      font-weight: 400;
-      letter-spacing: -.035em;
-      white-space: nowrap;
-    }
-    .ornament {
-      width: 48px;
-      height: 1px;
-      margin: 34px auto 22px;
-      background: var(--line);
-    }
-    .date {
-      margin: 0;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 300;
-      letter-spacing: .12em;
-    }
-    .prayer {
-      max-width: 660px;
-      margin: 64px auto 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(1.35rem, 3vw, 1.85rem);
-      line-height: 1.55;
-      font-weight: 400;
-    }
-    .amen {
-      margin: 20px 0 0;
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: .08em;
-    }
-    @keyframes appear {
-      from { opacity: 0; transform: translateY(12px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @media (max-width: 520px) {
-      body { padding: 18px; }
-      main { padding: 34px 4px; }
-      h1 { white-space: normal; }
-      .eyebrow { margin-bottom: 28px; letter-spacing: .2em; }
-      .prayer { margin-top: 48px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      main { animation: none; }
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <p class="eyebrow">Selamat datang, buah hati kami</p>
-    <h1>Nayra Tasbiha Ihyak</h1>
-    <div class="ornament" aria-hidden="true"></div>
-    <p class="date">28 Desember 2026</p>
-    <p class="prayer">
-      Semoga hidupmu menjadi tasbih yang tak pernah putus menyebut nama-Nya,
-      dan jiwamu senantiasa bercahaya dalam limpahan kasih dan rahmat-Nya.
-    </p>
-    <p class="amen">Amin ya Rabbal 'alamin.</p>
-  </main>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6f0">
+<title>Undangan Akikah | Nayra Tasbiha Ihyak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f6f0;--ink:#51483f;--muted:#918574;--line:#d5c9b7;--accent:#9a866b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(224,215,198,.36),transparent 45%),var(--paper);color:var(--ink);font-family:Manrope,sans-serif;font-weight:300;text-align:center}
+main{width:min(100% - 32px,760px);margin:34px auto;padding:clamp(28px,6vw,66px) clamp(20px,7vw,76px);border:1px solid var(--line);outline:1px solid rgba(213,201,183,.45);outline-offset:6px;animation:appear 1.2s ease both}
+.top{color:var(--accent);font-size:10px;letter-spacing:.28em;text-transform:uppercase;margin:0 0 24px}
+.bismillah{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;color:var(--accent);margin:0 0 30px}
+.intro{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.35rem,3.5vw,1.75rem);line-height:1.5;margin:0 auto 28px;max-width:560px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(2.5rem,8vw,4.7rem);line-height:1.05;letter-spacing:-.035em;margin:0}
+.name-meaning{margin:12px 0 0;color:var(--muted);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.45rem;font-style:italic;letter-spacing:.02em}.subtitle{color:var(--muted);font-size:10px;letter-spacing:.24em;text-transform:uppercase;margin:18px 0 0}
+.rule{width:52px;height:1px;background:var(--line);margin:30px auto}
+.event{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.event-item{padding:18px 10px;border-block:1px solid var(--line);background:rgba(255,255,255,.42)}
+.label{display:block;color:var(--muted);font-size:9px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.value{display:block;font-size:12px;line-height:1.7;font-weight:400}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.8rem;margin:0 0 18px}
+.meaning,.prayer{max-width:560px;margin:0 auto;font-size:12px;line-height:2;color:var(--muted)}
+.meaning p{margin:5px 0}.meaning strong{color:var(--ink);font-weight:500}
+.summary{margin:18px auto 0!important;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.45rem;line-height:1.45!important}
+.flourish{color:var(--line);font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;letter-spacing:.35em;margin:22px 0}
+.prayer{color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.25rem,3vw,1.55rem);line-height:1.6;font-style:italic}
+.amen{color:var(--muted);font-size:10px;letter-spacing:.12em;margin-top:18px}
+.closing{margin:42px 0 0;color:var(--muted);font-size:11px;line-height:1.8}.parents{margin:10px 0 0;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;font-style:italic}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){main{margin:20px auto}.event{grid-template-columns:1fr;gap:8px}.event-item{padding:13px 10px}.label{margin-bottom:4px}}
+@media(prefers-reduced-motion:reduce){main{animation:none}}
+</style></head>
+<body><main>
+<p class="top">Dengan memohon rahmat dan ridha Allah SWT</p>
+<p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p class="intro">Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara tasyakuran akikah putri kami.</p>
+<h1>Nayra Tasbiha Ihyak</h1><p class="name-meaning">Cahaya yang bertasbih</p><p class="subtitle">Putri tercinta kami</p><div class="rule"></div>
+<section class="event" aria-label="Informasi acara">
+<div class="event-item"><span class="label">Hari, tanggal</span><span class="value">Minggu<br>3 Januari 2027</span></div>
+<div class="event-item"><span class="label">Waktu</span><span class="value">19.40 WIB<br>(setelah shalat Isya')</span></div>
+<div class="event-item"><span class="label">Tempat</span><span class="value">Griya Yudha Garuda<br>Blok A 10</span></div>
+</section>
+<div class="flourish" aria-hidden="true">✧ ❧ ✧</div><section aria-labelledby="doa"><h2 id="doa">Doa untuk Nayra</h2>
+<p class="prayer">Semesta tak pernah sunyi; langit, bumi, dan segala isinya senantiasa bertasbih memuji-Nya. Semoga hidupmu menjadi bagian dari tasbih semesta, dan jiwamu senantiasa bercahaya dalam limpahan kasih dan rahmat-Nya.</p>
+<p class="amen">Amin ya Rabbal 'alamin.</p></section>
+<p class="closing">Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan turut mendoakan putri kami.</p>
+<div class="flourish" aria-hidden="true">❧</div><p class="closing">Dengan hormat dan penuh syukur</p><p class="parents">(Ihyak dan Ita)</p>
+</main></body></html>
